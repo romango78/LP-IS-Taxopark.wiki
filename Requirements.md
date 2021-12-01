@@ -16,7 +16,7 @@ The dispatcher (user) must be able to:
     -	A car model;
     -	A driver full name.
 
-## Main Business flows:
+## Main Business flows
 -	A just created order is become in "pending" state. The transition from "pending" state is possible only to the "in progress" state and only if a car serving this order is specified. An order can go to the "completed" state only from the "in progress" state and when the order's completion date/time is specified.
 -	The mandatory fields for an order are: date/time of order, customer information, address and GPS coordinates of dispatch, address and GPS coordinates of destination.
 -	The mandatory field for a car is: registration number.
